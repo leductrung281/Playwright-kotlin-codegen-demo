@@ -1,0 +1,15 @@
+{
+  "name": "playwright-kotlin",
+  "version": "1.0.0",
+  "description": "Framework automation testing sử dụng **Playwright** và **Kotlin** với mô hình **Page Object Model (POM)**. Dự án được thiết kế để dễ dàng mở rộng và bảo trì với cấu trúc rõ ràng, tách biệt giữa test logic và core logic.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/mcp": "github:microsoft/playwright-mcp"
+  }
+}

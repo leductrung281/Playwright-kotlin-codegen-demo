@@ -1,0 +1,11 @@
+{
+  "scenarios": [
+    {
+      "name": "Check title contains on example.com",
+      "steps": [
+        { "action": "goto", "url": "https://example.com" },
+        { "action": "assertTitle", "value": "Example" }
+      ]
+    }
+  ]
+}
